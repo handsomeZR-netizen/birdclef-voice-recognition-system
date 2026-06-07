@@ -1,0 +1,21 @@
+{
+  "total_train_records": 35549,
+  "total_taxonomy_records": 234,
+  "total_soundscape_windows": 1478,
+  "unique_train_labels": 206,
+  "unique_taxonomy_labels": 234,
+  "unique_soundscape_files": 66,
+  "train_audio_dir_file_count": 35549,
+  "train_soundscape_dir_file_count": 10658,
+  "missing_train_audio_count": 0,
+  "missing_soundscape_file_count": 0,
+  "unlabeled_soundscape_file_count": 10592,
+  "missing_train_label_count": 0,
+  "missing_soundscape_label_count": 0,
+  "windows_with_multiple_labels": 1322,
+  "average_labels_per_window": 4.2246278755074425,
+  "max_labels_per_window": 10,
+  "train_records_with_secondary_labels": 4372,
+  "sample_missing_train_audio": [],
+  "sample_missing_soundscapes": []
+}

@@ -1,0 +1,20 @@
+{
+  "tables": [
+    "validation_report.json",
+    "summary_metrics.csv",
+    "summary_metrics.json",
+    "train_class_distribution.csv",
+    "top_train_labels.csv",
+    "top_soundscape_labels.csv",
+    "labels_per_window_distribution.csv",
+    "sample_soundscape_windows.csv",
+    "sample_audio_records.csv"
+  ],
+  "figures": [
+    "train_class_distribution.png",
+    "top_train_labels.png",
+    "top_soundscape_labels.png",
+    "labels_per_window.png",
+    "sample_audio_overview.png"
+  ]
+}

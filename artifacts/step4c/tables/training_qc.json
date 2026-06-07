@@ -1,0 +1,33 @@
+{
+  "model": "crnn_logmel_specaug",
+  "sample_count": 739,
+  "label_column_count": 75,
+  "spectrogram_shape": [
+    128,
+    313
+  ],
+  "fit_seconds": 168.85,
+  "device": "cuda",
+  "saved_model_count": 5,
+  "n_splits": 5,
+  "random_seed": 2026,
+  "specaugment": {
+    "freq_mask_param": 24,
+    "time_mask_param": 40,
+    "num_freq_masks": 2,
+    "num_time_masks": 2
+  },
+  "model_summary": {
+    "architecture": "Conv2d(1->32->64->128) + AdaptiveAvgPool2d((1, 32)) + BiLSTM(hidden=64) + Linear",
+    "lstm_hidden": 64,
+    "time_steps_after_pool": 32,
+    "dropout": 0.3
+  },
+  "saved_model_paths": [
+    "models\\best_model_fold1.pt",
+    "models\\best_model_fold2.pt",
+    "models\\best_model_fold3.pt",
+    "models\\best_model_fold4.pt",
+    "models\\best_model_fold5.pt"
+  ]
+}

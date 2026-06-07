@@ -1,0 +1,4 @@
+source,filename,label_summary,sample_rate,duration_seconds_loaded
+train_audio,compau/XC816881.ogg,compau,32000,12.0
+train_audio,roahaw/iNat116417.ogg,roahaw,32000,12.0
+train_soundscapes,BC2026_Train_0065_S23_20241124_040002.ogg,00:00:00-00:00:05: 43435;47158son02;47158son06;47158son14;47158son25 | 00:00:05-00:00:10: 43435;47158son02;47158son06;47158son14;47158son25,32000,12.0

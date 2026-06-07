@@ -1,0 +1,76 @@
+column_index,label,window_count,class_name,common_name,scientific_name
+0,116570,26,Reptilia,Southern Spectacled Caiman,Caiman yacare
+1,1491113,158,Amphibia,Guaraní leaf-litter frog,Adenomera guarani
+2,22961,72,Amphibia,Pointedbelly Frog,Leptodactylus podicipinus
+3,22967,310,Amphibia,Marbled White-lipped Frog,Leptodactylus elenae
+4,22973,426,Amphibia,Whistling Grass Frog,Leptodactylus fuscus
+5,23158,350,Amphibia,Pale-legged Weeping Frog,Physalaemus albonotatus
+6,24279,346,Amphibia,Lesser Snouted Tree Frog,Scinax nasicus
+7,24321,344,Amphibia,Mato Grosso Snouted Tree Frog,Scinax acuminatus
+8,25073,24,Amphibia,Chiasmocleis mehelyi,Chiasmocleis mehelyi
+9,25092,48,Amphibia,Two-colored oval frog,Elachistocleis bicolor
+10,326272,46,Amphibia,Weeping Frog,Physalaemus biligonigerus
+11,43435,24,Mammalia,Black Howling Monkey,Alouatta caraya
+12,47144,30,Mammalia,Domestic Dog,Canis familiaris
+13,47158son01,46,Insecta,Insect sonotype01,Insect son01
+14,47158son02,14,Insecta,Insect sonotype02,Insect son02
+15,47158son03,66,Insecta,Insect sonotype03,Insect son03
+16,47158son04,34,Insecta,Insect sonotype04,Insect son04
+17,47158son05,6,Insecta,Insect sonotype05,Insect son05
+18,47158son06,36,Insecta,Insect sonotype06,Insect son06
+19,47158son07,96,Insecta,Insect sonotype07,Insect son07
+20,47158son08,34,Insecta,Insect sonotype08,Insect son08
+21,47158son09,12,Insecta,Insect sonotype09,Insect son09
+22,47158son10,66,Insecta,Insect sonotype10,Insect son10
+23,47158son11,72,Insecta,Insect sonotype11,Insect son11
+24,47158son12,10,Insecta,Insect sonotype12,Insect son12
+25,47158son13,72,Insecta,Insect sonotype13,Insect son13
+26,47158son14,24,Insecta,Insect sonotype14,Insect son14
+27,47158son15,24,Insecta,Insect sonotype15,Insect son15
+28,47158son16,24,Insecta,Insect sonotype16,Insect son16
+29,47158son17,86,Insecta,Insect sonotype17,Insect son17
+30,47158son18,24,Insecta,Insect sonotype18,Insect son18
+31,47158son19,10,Insecta,Insect sonotype19,Insect son19
+32,47158son20,24,Insecta,Insect sonotype20,Insect son20
+33,47158son21,44,Insecta,Insect sonotype21,Insect son21
+34,47158son22,48,Insecta,Insect sonotype22,Insect son22
+35,47158son23,48,Insecta,Insect sonotype23,Insect son23
+36,47158son24,48,Insecta,Insect sonotype24,Insect son24
+37,47158son25,168,Insecta,Insect sonotype25,Insect son25
+38,516975,26,Mammalia,Hooded Capuchin,Sapajus cay
+39,517063,626,Amphibia,Southern Orange-legged Leaf Frog,Pithecopus azureus
+40,555146,420,Amphibia,Chaco Tree Frog,Boana raniceps
+41,65377,18,Amphibia,Lesser Tree Frog,Dendropsophus minutus
+42,65380,666,Amphibia,Dwarf Tree Frog,Dendropsophus nanus
+43,66971,298,Amphibia,Paraguayan Swimming Frog,Pseudis platensis
+44,67107,18,Amphibia,Rococo Toad,Rhinella diptycha
+45,67252,4,Amphibia,Milk Frog,Trachycephalus typhonius
+46,74113,4,Mammalia,Highland,Bos taurus
+47,bafcur1,18,Aves,Bare-faced Curassow,Crax fasciolata
+48,bufpar,28,Aves,Turquoise-fronted Amazon,Amazona aestiva
+49,bunibi1,4,Aves,Buff-necked Ibis,Theristicus caudatus
+50,chacha1,130,Aves,Chaco Chachalaca,Ortalis canicollis
+51,chvcon1,70,Aves,Chestnut-vented Conebill,Conirostrum speciosum
+52,compau,76,Aves,Pauraque,Nyctidromus albicollis
+53,compot1,6,Aves,Common Potoo,Nyctibius griseus
+54,fusfly1,6,Aves,Fuscous Flycatcher,Cnemotriccus fuscatus
+55,grekis,4,Aves,Great Kiskadee,Pitangus sulphuratus
+56,hyamac1,20,Aves,Hyacinth Macaw,Anodorhynchus hyacinthinus
+57,limpki,6,Aves,Limpkin,Aramus guarauna
+58,litnig1,74,Aves,Little Nightjar,Setopagis parvula
+59,magant1,10,Aves,Mato Grosso Antbird,Cercomacra melanaria
+60,nacnig1,22,Aves,Nacunda Nighthawk,Chordeiles nacunda
+61,orwpar,26,Aves,Orange-winged Amazon,Amazona amazonica
+62,plcjay1,2,Aves,Plush-crested Jay,Cyanocorax chrysops
+63,purjay1,10,Aves,Purplish Jay,Cyanocorax cyanomelas
+64,redjun,24,Aves,Red Junglefowl,Gallus gallus
+65,rufhor2,8,Aves,Rufous Hornero,Furnarius rufus
+66,ruther1,2,Aves,Rufescent Tiger Heron,Tigrisoma lineatum
+67,rutjac1,2,Aves,Rufous-tailed Jacamar,Galbula ruficauda
+68,sibtan2,2,Aves,Silver-beaked Tanager,Ramphocelus carbo
+69,strher2,4,Aves,Striated Heron,Butorides striata
+70,thlwre1,4,Aves,Thrush-like Wren,Campylorhynchus turdinus
+71,trsowl,52,Aves,Tropical Screech Owl,Megascops choliba
+72,undtin1,86,Aves,Undulated Tinamou,Crypturellus undulatus
+73,wfwduc1,2,Aves,White-faced Whistling Duck,Dendrocygna viduata
+74,whtdov,126,Aves,White-tipped Dove,Leptotila verreauxi

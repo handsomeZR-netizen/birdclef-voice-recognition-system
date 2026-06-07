@@ -1,0 +1,7 @@
+{
+  "tables": [
+    "groupcv_results.csv",
+    "groupcv_fold_results.csv",
+    "groupcv_summary.json"
+  ]
+}

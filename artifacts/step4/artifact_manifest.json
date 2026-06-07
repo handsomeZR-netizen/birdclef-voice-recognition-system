@@ -1,0 +1,30 @@
+{
+  "tables": [
+    "cv_results.csv",
+    "fold_results.csv",
+    "per_label_results.csv",
+    "oof_predictions.csv",
+    "epoch_history.csv",
+    "spectrogram_metadata.csv",
+    "precompute_qc.json",
+    "runtime_environment.json",
+    "training_manifest.json",
+    "training_qc.json"
+  ],
+  "figures": [
+    "model_vs_classical.png",
+    "dl_training_curves.png",
+    "per_label_auc_top_bottom.png"
+  ],
+  "files": [
+    "models\\best_model_fold1.pt",
+    "models\\best_model_fold2.pt",
+    "models\\best_model_fold3.pt",
+    "models\\best_model_fold4.pt",
+    "models\\best_model_fold5.pt",
+    "models\\label_columns.json",
+    "models\\model_config.json",
+    "cache\\mel_spectrograms.npy",
+    "cache\\label_matrix.npy"
+  ]
+}

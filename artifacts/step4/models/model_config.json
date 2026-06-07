@@ -1,0 +1,20 @@
+{
+  "architecture": "Conv2d-BN-ReLU-MaxPool x2 + Conv2d-BN-ReLU + GlobalAvgPool + Dropout + Linear",
+  "sample_rate": 32000,
+  "duration_seconds": 5.0,
+  "n_fft": 2048,
+  "hop_length": 512,
+  "win_length": 2048,
+  "n_mels": 128,
+  "f_min": 50,
+  "f_max": 14000,
+  "top_db": 80,
+  "batch_size": 32,
+  "max_epochs": 25,
+  "early_stopping_patience": 5,
+  "scheduler_patience": 2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "dropout": 0.3,
+  "threshold": 0.5
+}

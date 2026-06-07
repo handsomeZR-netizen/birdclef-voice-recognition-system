@@ -1,0 +1,80 @@
+{
+  "subsets": [
+    {
+      "name": "A0_full",
+      "feature_count": 161,
+      "macro_roc_auc": 0.9722271503038475,
+      "macro_roc_auc_std": 0.005936762399711741,
+      "macro_f1": 0.5074559869455472,
+      "mAP": 0.8366438087632722,
+      "fit_seconds": 148.215
+    },
+    {
+      "name": "A1_no_pitch",
+      "feature_count": 156,
+      "macro_roc_auc": 0.9734531663586015,
+      "macro_roc_auc_std": 0.007269386839188803,
+      "macro_f1": 0.497854680235161,
+      "mAP": 0.838909066283132,
+      "fit_seconds": 163.339
+    },
+    {
+      "name": "A2_no_rhythm",
+      "feature_count": 155,
+      "macro_roc_auc": 0.9764427541049707,
+      "macro_roc_auc_std": 0.0024816510188527315,
+      "macro_f1": 0.5018084679333932,
+      "mAP": 0.8448763638002053,
+      "fit_seconds": 123.377
+    },
+    {
+      "name": "A3_no_timbre",
+      "feature_count": 137,
+      "macro_roc_auc": 0.9674303697799915,
+      "macro_roc_auc_std": 0.003357819068732179,
+      "macro_f1": 0.4728608855985339,
+      "mAP": 0.8247572680472098,
+      "fit_seconds": 114.794
+    },
+    {
+      "name": "A4_no_mfcc",
+      "feature_count": 41,
+      "macro_roc_auc": 0.9676816752705241,
+      "macro_roc_auc_std": 0.004430857027204296,
+      "macro_f1": 0.518826875497404,
+      "mAP": 0.8193153586709491,
+      "fit_seconds": 118.053
+    },
+    {
+      "name": "A5_no_volume",
+      "feature_count": 157,
+      "macro_roc_auc": 0.9683393314272681,
+      "macro_roc_auc_std": 0.005616596420545291,
+      "macro_f1": 0.5071390346188707,
+      "mAP": 0.842041724356395,
+      "fit_seconds": 112.538
+    },
+    {
+      "name": "A6_only_mfcc",
+      "feature_count": 120,
+      "macro_roc_auc": 0.9658032598130324,
+      "macro_roc_auc_std": 0.007340046628291356,
+      "macro_f1": 0.4801369730731849,
+      "mAP": 0.8186530712163433,
+      "fit_seconds": 119.878
+    },
+    {
+      "name": "A7_only_mfcc_timbre",
+      "feature_count": 144,
+      "macro_roc_auc": 0.9736376376426954,
+      "macro_roc_auc_std": 0.0020953698383911973,
+      "macro_f1": 0.5134489486120544,
+      "mAP": 0.8451222447318922,
+      "fit_seconds": 111.509
+    }
+  ],
+  "model": "random_forest",
+  "n_splits": 5,
+  "random_seed": 2026,
+  "sample_count": 739
+}

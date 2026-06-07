@@ -1,0 +1,25 @@
+{
+  "sample_count": 739,
+  "feature_column_count": 161,
+  "label_column_count": 75,
+  "model_count": 4,
+  "failure_model_count": 0,
+  "model_timings_seconds": {
+    "logistic_regression": 7.087,
+    "linear_svm": 24.732,
+    "random_forest": 154.86,
+    "knn": 8.392
+  },
+  "dataset_info": {
+    "features_raw_rows": 1478,
+    "labels_raw_rows": 1478,
+    "window_index_raw_rows": 1478,
+    "features_dedup_rows": 739,
+    "labels_dedup_rows": 739,
+    "window_index_dedup_rows": 739,
+    "features_duplicates_removed": 739,
+    "labels_duplicates_removed": 739,
+    "window_index_duplicates_removed": 739,
+    "merged_sample_count": 739
+  }
+}

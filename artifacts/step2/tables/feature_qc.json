@@ -1,0 +1,12 @@
+{
+  "total_windows": 1478,
+  "feature_row_count": 1478,
+  "label_row_count": 1478,
+  "active_label_count": 75,
+  "feature_column_count": 161,
+  "extracted_ok_count": 1478,
+  "failure_count": 0,
+  "short_audio_count": 0,
+  "near_silent_count": 0,
+  "rows_with_non_finite_features": 0
+}

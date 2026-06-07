@@ -1,0 +1,13 @@
+{
+  "tables": [
+    "window_index.csv",
+    "ml_features.csv",
+    "label_matrix.csv",
+    "active_labels.csv",
+    "window_qc.csv",
+    "feature_failures.csv",
+    "feature_manifest.json",
+    "feature_qc.json",
+    "runtime_environment.json"
+  ]
+}

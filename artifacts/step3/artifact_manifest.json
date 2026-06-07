@@ -1,0 +1,14 @@
+{
+  "tables": [
+    "cv_results.csv",
+    "fold_results.csv",
+    "per_label_results.csv",
+    "oof_predictions.csv",
+    "training_manifest.json",
+    "training_qc.json"
+  ],
+  "figures": [
+    "model_comparison.png",
+    "per_label_auc_top_bottom.png"
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "runs": [
+    {
+      "run_status": "completed",
+      "started_at": "2026-04-10T12:59:20+08:00",
+      "finished_at": "2026-04-10T12:59:35+08:00",
+      "environment_name": "smart_audio_hw",
+      "tasks": [
+        {
+          "id": "S1-01",
+          "task": "Validate CSV schema and directory structure",
+          "status": "Completed",
+          "output": "Validation report and missing-file scan",
+          "started_at": "2026-04-10T12:59:20+08:00",
+          "finished_at": "2026-04-10T12:59:24+08:00"
+        },
+        {
+          "id": "S1-02",
+          "task": "Build reusable metadata intake and validation layer",
+          "status": "Completed",
+          "output": "Python package under src/birdclef_step1",
+          "started_at": "2026-04-10T12:59:20+08:00",
+          "finished_at": "2026-04-10T12:59:24+08:00"
+        },
+        {
+          "id": "S1-03",
+          "task": "Export summary metrics and tabular EDA outputs",
+          "status": "Completed",
+          "output": "CSV and JSON tables under artifacts/step1/tables",
+          "started_at": "2026-04-10T12:59:24+08:00",
+          "finished_at": "2026-04-10T12:59:35+08:00"
+        },
+        {
+          "id": "S1-04",
+          "task": "Generate baseline EDA figures",
+          "status": "Completed",
+          "output": "PNG figures under artifacts/step1/figures",
+          "started_at": "2026-04-10T12:59:24+08:00",
+          "finished_at": "2026-04-10T12:59:35+08:00"
+        },
+        {
+          "id": "S1-05",
+          "task": "Publish dynamic progress board",
+          "status": "Completed",
+          "output": "progress.md plus progress_state.json",
+          "started_at": "2026-04-10T12:59:20+08:00",
+          "finished_at": "2026-04-10T12:59:35+08:00"
+        }
+      ],
+      "logs": [
+        {
+          "time": "2026-04-10T12:59:20+08:00",
+          "module": "Step 1",
+          "action": "Initialize pipeline",
+          "result": "Using environment smart_audio_hw"
+        },
+        {
+          "time": "2026-04-10T12:59:24+08:00",
+          "module": "Step 1",
+          "action": "Validate dataset",
+          "result": "train=35549, taxonomy=234, soundscape_windows=1478, missing_train_audio=0, missing_soundscapes=0"
+        },
+        {
+          "time": "2026-04-10T12:59:35+08:00",
+          "module": "Step 1",
+          "action": "Generate EDA artifacts",
+          "result": "tables=8, figures=5, avg_labels_per_window=4.225"
+        }
+      ],
+      "metrics": {
+        "train_record_count": 35549,
+        "taxonomy_label_count": 234,
+        "soundscape_window_count": 1478,
+        "unique_train_labels": 206,
+        "unique_soundscape_files": 66,
+        "train_audio_dir_file_count": 35549,
+        "train_soundscape_dir_file_count": 10658,
+        "missing_train_audio_count": 0,
+        "missing_soundscape_file_count": 0,
+        "unlabeled_soundscape_file_count": 10592,
+        "missing_train_labels_in_taxonomy": 0,
+        "missing_soundscape_labels_in_taxonomy": 0,
+        "windows_with_multiple_labels": 1322,
+        "average_labels_per_window": 4.225,
+        "max_labels_per_window": 10,
+        "train_records_with_secondary_labels": 4372,
+        "train_records_with_secondary_labels_ratio": 0.123,
+        "mean_secondary_labels_per_record": 0.209,
+        "progress_board": "progress.md"
+      },
+      "artifact_manifest": {
+        "tables": [
+          "summary_metrics.csv",
+          "summary_metrics.json",
+          "train_class_distribution.csv",
+          "top_train_labels.csv",
+          "top_soundscape_labels.csv",
+          "labels_per_window_distribution.csv",
+          "sample_soundscape_windows.csv",
+          "sample_audio_records.csv"
+        ],
+        "figures": [
+          "train_class_distribution.png",
+          "top_train_labels.png",
+          "top_soundscape_labels.png",
+          "labels_per_window.png",
+          "sample_audio_overview.png"
+        ]
+      }
+    },
+    {
+      "run_status": "completed",
+      "started_at": "2026-04-10T12:59:47+08:00",
+      "finished_at": "2026-04-10T12:59:57+08:00",
+      "environment_name": "unknown",
+      "tasks": [
+        {
+          "id": "S1-01",
+          "task": "Validate CSV schema and directory structure",
+          "status": "Completed",
+          "output": "Validation report and missing-file scan",
+          "started_at": "2026-04-10T12:59:47+08:00",
+          "finished_at": "2026-04-10T12:59:50+08:00"
+        },
+        {
+          "id": "S1-02",
+          "task": "Build reusable metadata intake and validation layer",
+          "status": "Completed",
+          "output": "Python package under src/birdclef_step1",
+          "started_at": "2026-04-10T12:59:47+08:00",
+          "finished_at": "2026-04-10T12:59:50+08:00"
+        },
+        {
+          "id": "S1-03",
+          "task": "Export summary metrics and tabular EDA outputs",
+          "status": "Completed",
+          "output": "CSV and JSON tables under artifacts/step1/tables",
+          "started_at": "2026-04-10T12:59:50+08:00",
+          "finished_at": "2026-04-10T12:59:57+08:00"
+        },
+        {
+          "id": "S1-04",
+          "task": "Generate baseline EDA figures",
+          "status": "Completed",
+          "output": "PNG figures under artifacts/step1/figures",
+          "started_at": "2026-04-10T12:59:50+08:00",
+          "finished_at": "2026-04-10T12:59:57+08:00"
+        },
+        {
+          "id": "S1-05",
+          "task": "Publish dynamic progress board",
+          "status": "Completed",
+          "output": "progress.md plus progress_state.json",
+          "started_at": "2026-04-10T12:59:47+08:00",
+          "finished_at": "2026-04-10T12:59:57+08:00"
+        }
+      ],
+      "logs": [
+        {
+          "time": "2026-04-10T12:59:47+08:00",
+          "module": "Step 1",
+          "action": "Initialize pipeline",
+          "result": "Using environment unknown"
+        },
+        {
+          "time": "2026-04-10T12:59:50+08:00",
+          "module": "Step 1",
+          "action": "Validate dataset",
+          "result": "train=35549, taxonomy=234, soundscape_windows=1478, missing_train_audio=0, missing_soundscapes=0"
+        },
+        {
+          "time": "2026-04-10T12:59:57+08:00",
+          "module": "Step 1",
+          "action": "Generate EDA artifacts",
+          "result": "tables=8, figures=5, avg_labels_per_window=4.225"
+        }
+      ],
+      "metrics": {
+        "train_record_count": 35549,
+        "taxonomy_label_count": 234,
+        "soundscape_window_count": 1478,
+        "unique_train_labels": 206,
+        "unique_soundscape_files": 66,
+        "train_audio_dir_file_count": 35549,
+        "train_soundscape_dir_file_count": 10658,
+        "missing_train_audio_count": 0,
+        "missing_soundscape_file_count": 0,
+        "unlabeled_soundscape_file_count": 10592,
+        "missing_train_labels_in_taxonomy": 0,
+        "missing_soundscape_labels_in_taxonomy": 0,
+        "windows_with_multiple_labels": 1322,
+        "average_labels_per_window": 4.225,
+        "max_labels_per_window": 10,
+        "train_records_with_secondary_labels": 4372,
+        "train_records_with_secondary_labels_ratio": 0.123,
+        "mean_secondary_labels_per_record": 0.209,
+        "progress_board": "progress.md"
+      },
+      "artifact_manifest": {
+        "tables": [
+          "summary_metrics.csv",
+          "summary_metrics.json",
+          "train_class_distribution.csv",
+          "top_train_labels.csv",
+          "top_soundscape_labels.csv",
+          "labels_per_window_distribution.csv",
+          "sample_soundscape_windows.csv",
+          "sample_audio_records.csv"
+        ],
+        "figures": [
+          "train_class_distribution.png",
+          "top_train_labels.png",
+          "top_soundscape_labels.png",
+          "labels_per_window.png",
+          "sample_audio_overview.png"
+        ]
+      }
+    },
+    {
+      "run_status": "completed",
+      "started_at": "2026-04-10T13:01:09+08:00",
+      "finished_at": "2026-04-10T13:01:19+08:00",
+      "environment_name": "smart_audio_hw",
+      "tasks": [
+        {
+          "id": "S1-01",
+          "task": "Validate CSV schema and directory structure",
+          "status": "Completed",
+          "output": "Validation report and missing-file scan",
+          "started_at": "2026-04-10T13:01:09+08:00",
+          "finished_at": "2026-04-10T13:01:12+08:00"
+        },
+        {
+          "id": "S1-02",
+          "task": "Build reusable metadata intake and validation layer",
+          "status": "Completed",
+          "output": "Python package under src/birdclef_step1",
+          "started_at": "2026-04-10T13:01:09+08:00",
+          "finished_at": "2026-04-10T13:01:12+08:00"
+        },
+        {
+          "id": "S1-03",
+          "task": "Export summary metrics and tabular EDA outputs",
+          "status": "Completed",
+          "output": "CSV and JSON tables under artifacts/step1/tables",
+          "started_at": "2026-04-10T13:01:12+08:00",
+          "finished_at": "2026-04-10T13:01:19+08:00"
+        },
+        {
+          "id": "S1-04",
+          "task": "Generate baseline EDA figures",
+          "status": "Completed",
+          "output": "PNG figures under artifacts/step1/figures",
+          "started_at": "2026-04-10T13:01:12+08:00",
+          "finished_at": "2026-04-10T13:01:19+08:00"
+        },
+        {
+          "id": "S1-05",
+          "task": "Publish dynamic progress board",
+          "status": "Completed",
+          "output": "progress.md plus progress_state.json",
+          "started_at": "2026-04-10T13:01:09+08:00",
+          "finished_at": "2026-04-10T13:01:19+08:00"
+        }
+      ],
+      "logs": [
+        {
+          "time": "2026-04-10T13:01:09+08:00",
+          "module": "Step 1",
+          "action": "Initialize pipeline",
+          "result": "Using environment smart_audio_hw"
+        },
+        {
+          "time": "2026-04-10T13:01:12+08:00",
+          "module": "Step 1",
+          "action": "Validate dataset",
+          "result": "train=35549, taxonomy=234, soundscape_windows=1478, missing_train_audio=0, missing_soundscapes=0"
+        },
+        {
+          "time": "2026-04-10T13:01:19+08:00",
+          "module": "Step 1",
+          "action": "Generate EDA artifacts",
+          "result": "tables=9, figures=5, avg_labels_per_window=4.225"
+        }
+      ],
+      "metrics": {
+        "train_record_count": 35549,
+        "taxonomy_label_count": 234,
+        "soundscape_window_count": 1478,
+        "unique_train_labels": 206,
+        "unique_soundscape_files": 66,
+        "train_audio_dir_file_count": 35549,
+        "train_soundscape_dir_file_count": 10658,
+        "missing_train_audio_count": 0,
+        "missing_soundscape_file_count": 0,
+        "unlabeled_soundscape_file_count": 10592,
+        "missing_train_labels_in_taxonomy": 0,
+        "missing_soundscape_labels_in_taxonomy": 0,
+        "windows_with_multiple_labels": 1322,
+        "average_labels_per_window": 4.225,
+        "max_labels_per_window": 10,
+        "train_records_with_secondary_labels": 4372,
+        "train_records_with_secondary_labels_ratio": 0.123,
+        "mean_secondary_labels_per_record": 0.209,
+        "progress_board": "progress.md"
+      },
+      "artifact_manifest": {
+        "tables": [
+          "validation_report.json",
+          "summary_metrics.csv",
+          "summary_metrics.json",
+          "train_class_distribution.csv",
+          "top_train_labels.csv",
+          "top_soundscape_labels.csv",
+          "labels_per_window_distribution.csv",
+          "sample_soundscape_windows.csv",
+          "sample_audio_records.csv"
+        ],
+        "figures": [
+          "train_class_distribution.png",
+          "top_train_labels.png",
+          "top_soundscape_labels.png",
+          "labels_per_window.png",
+          "sample_audio_overview.png"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sample_count": 739,
+  "label_column_count": 75,
+  "spectrogram_shape": [
+    128,
+    313
+  ],
+  "model_count": 1,
+  "failure_model_count": 0,
+  "model_timings_seconds": {
+    "cnn_logmel": 516.012
+  },
+  "device": "cuda",
+  "gpu_count": 1,
+  "torch_cuda_available": true,
+  "saved_model_count": 5,
+  "skipped_sample_count": 0,
+  "step2_duplicate_rows_removed": 739
+}

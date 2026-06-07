@@ -1,0 +1,10 @@
+{
+  "tables": [
+    "ablation_results.csv",
+    "ablation_fold_results.csv",
+    "ablation_summary.json"
+  ],
+  "figures": [
+    "ablation_bar.png"
+  ]
+}

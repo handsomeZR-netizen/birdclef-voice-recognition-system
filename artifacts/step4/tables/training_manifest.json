@@ -1,0 +1,160 @@
+{
+  "environment_name": "vision_lab",
+  "runtime_environment": {
+    "python_executable": "C:\\Users\\86151\\miniconda3\\envs\\vision_lab\\python.exe",
+    "python_version": "3.10.19",
+    "gpu": {
+      "nvidia_smi_available": true,
+      "gpu_count": 1,
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+          "driver_version": "580.97",
+          "memory_total": "8188 MiB"
+        }
+      ],
+      "nvidia_smi_output_excerpt": "Fri Apr 10 15:30:55 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.97                 Driver Version: 580.97         CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 4060 ...  WDDM  |   00000000:01:00.0 Off |                  N/A |\n| N/A   45C    P8              7W /   55W |       0MiB /   8188MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                   "
+    },
+    "torch": {
+      "torch_installed": true,
+      "torch_version": "2.4.1",
+      "torch_cuda_available": true,
+      "torch_cuda_version": "12.4",
+      "torch_cuda_device_count": 1,
+      "torch_cuda_device_names": [
+        "NVIDIA GeForce RTX 4060 Laptop GPU"
+      ]
+    },
+    "stage_policy": {
+      "step2_gpu_usage": "disabled_by_design",
+      "reason": "Step 2 keeps CPU-friendly handcrafted speech/audio features and reserves GPU for downstream deep learning stages.",
+      "recommended_gpu_stage": "step4_cnn_baseline"
+    },
+    "cross_env_pipeline": {
+      "precompute_python": "C:\\Users\\86151\\miniconda3\\envs\\smart_audio_hw\\python.exe",
+      "training_python": "C:\\Users\\86151\\miniconda3\\envs\\vision_lab\\python.exe"
+    }
+  },
+  "cross_env_pipeline": {
+    "audio_precompute_env_python": "C:\\Users\\86151\\miniconda3\\envs\\smart_audio_hw\\python.exe",
+    "cnn_training_env_python": "C:\\Users\\86151\\miniconda3\\envs\\vision_lab\\python.exe"
+  },
+  "n_splits": 5,
+  "random_seed": 2026,
+  "label_columns": [
+    "116570",
+    "1491113",
+    "22961",
+    "22967",
+    "22973",
+    "23158",
+    "24279",
+    "24321",
+    "25073",
+    "25092",
+    "326272",
+    "43435",
+    "47144",
+    "47158son01",
+    "47158son02",
+    "47158son03",
+    "47158son04",
+    "47158son05",
+    "47158son06",
+    "47158son07",
+    "47158son08",
+    "47158son09",
+    "47158son10",
+    "47158son11",
+    "47158son12",
+    "47158son13",
+    "47158son14",
+    "47158son15",
+    "47158son16",
+    "47158son17",
+    "47158son18",
+    "47158son19",
+    "47158son20",
+    "47158son21",
+    "47158son22",
+    "47158son23",
+    "47158son24",
+    "47158son25",
+    "516975",
+    "517063",
+    "555146",
+    "65377",
+    "65380",
+    "66971",
+    "67107",
+    "67252",
+    "74113",
+    "bafcur1",
+    "bufpar",
+    "bunibi1",
+    "chacha1",
+    "chvcon1",
+    "compau",
+    "compot1",
+    "fusfly1",
+    "grekis",
+    "hyamac1",
+    "limpki",
+    "litnig1",
+    "magant1",
+    "nacnig1",
+    "orwpar",
+    "plcjay1",
+    "purjay1",
+    "redjun",
+    "rufhor2",
+    "ruther1",
+    "rutjac1",
+    "sibtan2",
+    "strher2",
+    "thlwre1",
+    "trsowl",
+    "undtin1",
+    "wfwduc1",
+    "whtdov"
+  ],
+  "label_column_count": 75,
+  "input_cache_paths": {
+    "mel_spectrograms": "D:\\desktop\\大三下作业\\智慧语言\\大作业\\artifacts\\step4\\cache\\mel_spectrograms.npy",
+    "label_matrix": "D:\\desktop\\大三下作业\\智慧语言\\大作业\\artifacts\\step4\\cache\\label_matrix.npy",
+    "metadata_csv": "D:\\desktop\\大三下作业\\智慧语言\\大作业\\artifacts\\step4\\tables\\spectrogram_metadata.csv"
+  },
+  "step2_input_dir": "D:\\desktop\\大三下作业\\智慧语言\\大作业\\artifacts\\step2\\tables",
+  "step3_reference_dir": "D:\\desktop\\大三下作业\\智慧语言\\大作业\\artifacts\\step3\\tables",
+  "model_config": {
+    "architecture": "Conv2d-BN-ReLU-MaxPool x2 + Conv2d-BN-ReLU + GlobalAvgPool + Dropout + Linear",
+    "sample_rate": 32000,
+    "duration_seconds": 5.0,
+    "n_fft": 2048,
+    "hop_length": 512,
+    "win_length": 2048,
+    "n_mels": 128,
+    "f_min": 50,
+    "f_max": 14000,
+    "top_db": 80,
+    "batch_size": 32,
+    "max_epochs": 25,
+    "early_stopping_patience": 5,
+    "scheduler_patience": 2,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "threshold": 0.5
+  },
+  "dataset_info": {
+    "sample_count": 739,
+    "label_column_count": 75,
+    "spectrogram_shape": [
+      128,
+      313
+    ],
+    "step2_duplicate_rows_removed": 739,
+    "step3_reference_sample_count": 739,
+    "step3_reference_label_count": 75
+  }
+}

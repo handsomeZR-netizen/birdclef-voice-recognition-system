@@ -1,0 +1,22 @@
+{
+  "tables": [
+    "cv_results.csv",
+    "fold_results.csv",
+    "per_label_results.csv",
+    "oof_predictions.csv",
+    "epoch_history.csv",
+    "training_qc.json",
+    "specaug_delta_summary.json"
+  ],
+  "figures": [
+    "crnn_vs_specaug.png",
+    "specaug_training_curves.png"
+  ],
+  "files": [
+    "models\\best_model_fold1.pt",
+    "models\\best_model_fold2.pt",
+    "models\\best_model_fold3.pt",
+    "models\\best_model_fold4.pt",
+    "models\\best_model_fold5.pt"
+  ]
+}

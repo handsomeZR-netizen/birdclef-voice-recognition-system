@@ -1,0 +1,1530 @@
+{
+  "modules": {
+    "step1": {
+      "module_id": "step1",
+      "module_name": "Step 1 Data Intake and EDA",
+      "artifact_root": "artifacts/step1",
+      "notes": "Local dataset used, no Kaggle CLI",
+      "runs": [
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T12:59:20+08:00",
+          "finished_at": "2026-04-10T12:59:35+08:00",
+          "environment_name": "smart_audio_hw",
+          "tasks": [
+            {
+              "id": "S1-01",
+              "task": "Validate CSV schema and directory structure",
+              "status": "Completed",
+              "output": "Validation report and missing-file scan",
+              "started_at": "2026-04-10T12:59:20+08:00",
+              "finished_at": "2026-04-10T12:59:24+08:00"
+            },
+            {
+              "id": "S1-02",
+              "task": "Build reusable metadata intake and validation layer",
+              "status": "Completed",
+              "output": "Python package under src/birdclef_step1",
+              "started_at": "2026-04-10T12:59:20+08:00",
+              "finished_at": "2026-04-10T12:59:24+08:00"
+            },
+            {
+              "id": "S1-03",
+              "task": "Export summary metrics and tabular EDA outputs",
+              "status": "Completed",
+              "output": "CSV and JSON tables under artifacts/step1/tables",
+              "started_at": "2026-04-10T12:59:24+08:00",
+              "finished_at": "2026-04-10T12:59:35+08:00"
+            },
+            {
+              "id": "S1-04",
+              "task": "Generate baseline EDA figures",
+              "status": "Completed",
+              "output": "PNG figures under artifacts/step1/figures",
+              "started_at": "2026-04-10T12:59:24+08:00",
+              "finished_at": "2026-04-10T12:59:35+08:00"
+            },
+            {
+              "id": "S1-05",
+              "task": "Publish dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md plus progress_state.json",
+              "started_at": "2026-04-10T12:59:20+08:00",
+              "finished_at": "2026-04-10T12:59:35+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T12:59:20+08:00",
+              "module": "Step 1",
+              "action": "Initialize pipeline",
+              "result": "Using environment smart_audio_hw"
+            },
+            {
+              "time": "2026-04-10T12:59:24+08:00",
+              "module": "Step 1",
+              "action": "Validate dataset",
+              "result": "train=35549, taxonomy=234, soundscape_windows=1478, missing_train_audio=0, missing_soundscapes=0"
+            },
+            {
+              "time": "2026-04-10T12:59:35+08:00",
+              "module": "Step 1",
+              "action": "Generate EDA artifacts",
+              "result": "tables=8, figures=5, avg_labels_per_window=4.225"
+            }
+          ],
+          "metrics": {
+            "train_record_count": 35549,
+            "taxonomy_label_count": 234,
+            "soundscape_window_count": 1478,
+            "unique_train_labels": 206,
+            "unique_soundscape_files": 66,
+            "train_audio_dir_file_count": 35549,
+            "train_soundscape_dir_file_count": 10658,
+            "missing_train_audio_count": 0,
+            "missing_soundscape_file_count": 0,
+            "unlabeled_soundscape_file_count": 10592,
+            "missing_train_labels_in_taxonomy": 0,
+            "missing_soundscape_labels_in_taxonomy": 0,
+            "windows_with_multiple_labels": 1322,
+            "average_labels_per_window": 4.225,
+            "max_labels_per_window": 10,
+            "train_records_with_secondary_labels": 4372,
+            "train_records_with_secondary_labels_ratio": 0.123,
+            "mean_secondary_labels_per_record": 0.209,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "summary_metrics.csv",
+              "summary_metrics.json",
+              "train_class_distribution.csv",
+              "top_train_labels.csv",
+              "top_soundscape_labels.csv",
+              "labels_per_window_distribution.csv",
+              "sample_soundscape_windows.csv",
+              "sample_audio_records.csv"
+            ],
+            "figures": [
+              "train_class_distribution.png",
+              "top_train_labels.png",
+              "top_soundscape_labels.png",
+              "labels_per_window.png",
+              "sample_audio_overview.png"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T12:59:47+08:00",
+          "finished_at": "2026-04-10T12:59:57+08:00",
+          "environment_name": "unknown",
+          "tasks": [
+            {
+              "id": "S1-01",
+              "task": "Validate CSV schema and directory structure",
+              "status": "Completed",
+              "output": "Validation report and missing-file scan",
+              "started_at": "2026-04-10T12:59:47+08:00",
+              "finished_at": "2026-04-10T12:59:50+08:00"
+            },
+            {
+              "id": "S1-02",
+              "task": "Build reusable metadata intake and validation layer",
+              "status": "Completed",
+              "output": "Python package under src/birdclef_step1",
+              "started_at": "2026-04-10T12:59:47+08:00",
+              "finished_at": "2026-04-10T12:59:50+08:00"
+            },
+            {
+              "id": "S1-03",
+              "task": "Export summary metrics and tabular EDA outputs",
+              "status": "Completed",
+              "output": "CSV and JSON tables under artifacts/step1/tables",
+              "started_at": "2026-04-10T12:59:50+08:00",
+              "finished_at": "2026-04-10T12:59:57+08:00"
+            },
+            {
+              "id": "S1-04",
+              "task": "Generate baseline EDA figures",
+              "status": "Completed",
+              "output": "PNG figures under artifacts/step1/figures",
+              "started_at": "2026-04-10T12:59:50+08:00",
+              "finished_at": "2026-04-10T12:59:57+08:00"
+            },
+            {
+              "id": "S1-05",
+              "task": "Publish dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md plus progress_state.json",
+              "started_at": "2026-04-10T12:59:47+08:00",
+              "finished_at": "2026-04-10T12:59:57+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T12:59:47+08:00",
+              "module": "Step 1",
+              "action": "Initialize pipeline",
+              "result": "Using environment unknown"
+            },
+            {
+              "time": "2026-04-10T12:59:50+08:00",
+              "module": "Step 1",
+              "action": "Validate dataset",
+              "result": "train=35549, taxonomy=234, soundscape_windows=1478, missing_train_audio=0, missing_soundscapes=0"
+            },
+            {
+              "time": "2026-04-10T12:59:57+08:00",
+              "module": "Step 1",
+              "action": "Generate EDA artifacts",
+              "result": "tables=8, figures=5, avg_labels_per_window=4.225"
+            }
+          ],
+          "metrics": {
+            "train_record_count": 35549,
+            "taxonomy_label_count": 234,
+            "soundscape_window_count": 1478,
+            "unique_train_labels": 206,
+            "unique_soundscape_files": 66,
+            "train_audio_dir_file_count": 35549,
+            "train_soundscape_dir_file_count": 10658,
+            "missing_train_audio_count": 0,
+            "missing_soundscape_file_count": 0,
+            "unlabeled_soundscape_file_count": 10592,
+            "missing_train_labels_in_taxonomy": 0,
+            "missing_soundscape_labels_in_taxonomy": 0,
+            "windows_with_multiple_labels": 1322,
+            "average_labels_per_window": 4.225,
+            "max_labels_per_window": 10,
+            "train_records_with_secondary_labels": 4372,
+            "train_records_with_secondary_labels_ratio": 0.123,
+            "mean_secondary_labels_per_record": 0.209,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "summary_metrics.csv",
+              "summary_metrics.json",
+              "train_class_distribution.csv",
+              "top_train_labels.csv",
+              "top_soundscape_labels.csv",
+              "labels_per_window_distribution.csv",
+              "sample_soundscape_windows.csv",
+              "sample_audio_records.csv"
+            ],
+            "figures": [
+              "train_class_distribution.png",
+              "top_train_labels.png",
+              "top_soundscape_labels.png",
+              "labels_per_window.png",
+              "sample_audio_overview.png"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T13:01:09+08:00",
+          "finished_at": "2026-04-10T13:01:19+08:00",
+          "environment_name": "smart_audio_hw",
+          "tasks": [
+            {
+              "id": "S1-01",
+              "task": "Validate CSV schema and directory structure",
+              "status": "Completed",
+              "output": "Validation report and missing-file scan",
+              "started_at": "2026-04-10T13:01:09+08:00",
+              "finished_at": "2026-04-10T13:01:12+08:00"
+            },
+            {
+              "id": "S1-02",
+              "task": "Build reusable metadata intake and validation layer",
+              "status": "Completed",
+              "output": "Python package under src/birdclef_step1",
+              "started_at": "2026-04-10T13:01:09+08:00",
+              "finished_at": "2026-04-10T13:01:12+08:00"
+            },
+            {
+              "id": "S1-03",
+              "task": "Export summary metrics and tabular EDA outputs",
+              "status": "Completed",
+              "output": "CSV and JSON tables under artifacts/step1/tables",
+              "started_at": "2026-04-10T13:01:12+08:00",
+              "finished_at": "2026-04-10T13:01:19+08:00"
+            },
+            {
+              "id": "S1-04",
+              "task": "Generate baseline EDA figures",
+              "status": "Completed",
+              "output": "PNG figures under artifacts/step1/figures",
+              "started_at": "2026-04-10T13:01:12+08:00",
+              "finished_at": "2026-04-10T13:01:19+08:00"
+            },
+            {
+              "id": "S1-05",
+              "task": "Publish dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md plus progress_state.json",
+              "started_at": "2026-04-10T13:01:09+08:00",
+              "finished_at": "2026-04-10T13:01:19+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T13:01:09+08:00",
+              "module": "Step 1",
+              "action": "Initialize pipeline",
+              "result": "Using environment smart_audio_hw"
+            },
+            {
+              "time": "2026-04-10T13:01:12+08:00",
+              "module": "Step 1",
+              "action": "Validate dataset",
+              "result": "train=35549, taxonomy=234, soundscape_windows=1478, missing_train_audio=0, missing_soundscapes=0"
+            },
+            {
+              "time": "2026-04-10T13:01:19+08:00",
+              "module": "Step 1",
+              "action": "Generate EDA artifacts",
+              "result": "tables=9, figures=5, avg_labels_per_window=4.225"
+            }
+          ],
+          "metrics": {
+            "train_record_count": 35549,
+            "taxonomy_label_count": 234,
+            "soundscape_window_count": 1478,
+            "unique_train_labels": 206,
+            "unique_soundscape_files": 66,
+            "train_audio_dir_file_count": 35549,
+            "train_soundscape_dir_file_count": 10658,
+            "missing_train_audio_count": 0,
+            "missing_soundscape_file_count": 0,
+            "unlabeled_soundscape_file_count": 10592,
+            "missing_train_labels_in_taxonomy": 0,
+            "missing_soundscape_labels_in_taxonomy": 0,
+            "windows_with_multiple_labels": 1322,
+            "average_labels_per_window": 4.225,
+            "max_labels_per_window": 10,
+            "train_records_with_secondary_labels": 4372,
+            "train_records_with_secondary_labels_ratio": 0.123,
+            "mean_secondary_labels_per_record": 0.209,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "validation_report.json",
+              "summary_metrics.csv",
+              "summary_metrics.json",
+              "train_class_distribution.csv",
+              "top_train_labels.csv",
+              "top_soundscape_labels.csv",
+              "labels_per_window_distribution.csv",
+              "sample_soundscape_windows.csv",
+              "sample_audio_records.csv"
+            ],
+            "figures": [
+              "train_class_distribution.png",
+              "top_train_labels.png",
+              "top_soundscape_labels.png",
+              "labels_per_window.png",
+              "sample_audio_overview.png"
+            ]
+          }
+        }
+      ]
+    },
+    "step2": {
+      "module_id": "step2",
+      "module_name": "Step 2 Feature Engineering",
+      "artifact_root": "artifacts/step2",
+      "notes": "Speech-oriented 5-second window features; GPU reserved for later DL stages",
+      "runs": [
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T14:15:48+08:00",
+          "finished_at": "2026-04-10T14:19:40+08:00",
+          "environment_name": "smart_audio_hw",
+          "tasks": [
+            {
+              "id": "S2-01",
+              "task": "Build 5-second soundscape window index",
+              "status": "Completed",
+              "output": "window_index.csv and active_labels.csv inputs",
+              "started_at": "2026-04-10T14:15:48+08:00",
+              "finished_at": "2026-04-10T14:15:48+08:00"
+            },
+            {
+              "id": "S2-02",
+              "task": "Load and preprocess 5-second audio windows",
+              "status": "Completed",
+              "output": "Normalized mono windows at 32 kHz",
+              "started_at": "2026-04-10T14:15:48+08:00",
+              "finished_at": "2026-04-10T14:19:40+08:00"
+            },
+            {
+              "id": "S2-03",
+              "task": "Extract speech-oriented acoustic feature families",
+              "status": "Completed",
+              "output": "MFCC, pitch, RMS, timbre, onset-rate features",
+              "started_at": "2026-04-10T14:15:48+08:00",
+              "finished_at": "2026-04-10T14:19:40+08:00"
+            },
+            {
+              "id": "S2-04",
+              "task": "Export feature tables, label matrix, and QC reports",
+              "status": "Completed",
+              "output": "CSV and JSON outputs under artifacts/step2/tables",
+              "started_at": "2026-04-10T14:19:40+08:00",
+              "finished_at": "2026-04-10T14:19:40+08:00"
+            },
+            {
+              "id": "S2-05",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T14:15:48+08:00",
+              "finished_at": "2026-04-10T14:19:40+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T14:15:48+08:00",
+              "module": "Step 2",
+              "action": "Initialize pipeline",
+              "result": "Using environment smart_audio_hw"
+            },
+            {
+              "time": "2026-04-10T14:15:48+08:00",
+              "module": "Step 2",
+              "action": "Build window index",
+              "result": "windows=1478, active_labels=75"
+            },
+            {
+              "time": "2026-04-10T14:16:20+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=200/1478"
+            },
+            {
+              "time": "2026-04-10T14:16:52+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=400/1478"
+            },
+            {
+              "time": "2026-04-10T14:17:24+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=600/1478"
+            },
+            {
+              "time": "2026-04-10T14:17:54+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=800/1478"
+            },
+            {
+              "time": "2026-04-10T14:18:24+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1000/1478"
+            },
+            {
+              "time": "2026-04-10T14:18:57+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1200/1478"
+            },
+            {
+              "time": "2026-04-10T14:19:28+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1400/1478"
+            },
+            {
+              "time": "2026-04-10T14:19:40+08:00",
+              "module": "Step 2",
+              "action": "Extract window features",
+              "result": "feature_rows=1478, short_audio=0, near_silent=0, failures=0"
+            },
+            {
+              "time": "2026-04-10T14:19:40+08:00",
+              "module": "Step 2",
+              "action": "Write artifacts",
+              "result": "tables=8, features=162, active_labels=75"
+            }
+          ],
+          "metrics": {
+            "window_count": 1478,
+            "active_label_count": 75,
+            "feature_column_count": 162,
+            "failure_count": 0,
+            "near_silent_count": 0,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "window_index.csv",
+              "ml_features.csv",
+              "label_matrix.csv",
+              "active_labels.csv",
+              "window_qc.csv",
+              "feature_failures.csv",
+              "feature_manifest.json",
+              "feature_qc.json"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T13:14:28+08:00",
+          "finished_at": "2026-04-10T14:24:24+08:00",
+          "environment_name": "smart_audio_hw",
+          "tasks": [
+            {
+              "id": "S2-01",
+              "task": "Build 5-second soundscape window index",
+              "status": "Completed",
+              "output": "window_index.csv and active_labels.csv inputs",
+              "started_at": "2026-04-10T13:14:28+08:00",
+              "finished_at": "2026-04-10T13:14:28+08:00"
+            },
+            {
+              "id": "S2-02",
+              "task": "Load and preprocess 5-second audio windows",
+              "status": "Completed",
+              "output": "Normalized mono windows at 32 kHz",
+              "started_at": "2026-04-10T13:14:28+08:00",
+              "finished_at": "2026-04-10T14:24:24+08:00"
+            },
+            {
+              "id": "S2-03",
+              "task": "Extract speech-oriented acoustic feature families",
+              "status": "Completed",
+              "output": "MFCC, pitch, RMS, timbre, onset-rate features",
+              "started_at": "2026-04-10T13:14:28+08:00",
+              "finished_at": "2026-04-10T14:24:24+08:00"
+            },
+            {
+              "id": "S2-04",
+              "task": "Export feature tables, label matrix, and QC reports",
+              "status": "Completed",
+              "output": "CSV and JSON outputs under artifacts/step2/tables",
+              "started_at": "2026-04-10T14:24:24+08:00",
+              "finished_at": "2026-04-10T14:24:24+08:00"
+            },
+            {
+              "id": "S2-05",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T13:14:28+08:00",
+              "finished_at": "2026-04-10T14:24:24+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T13:14:28+08:00",
+              "module": "Step 2",
+              "action": "Initialize pipeline",
+              "result": "Using environment smart_audio_hw"
+            },
+            {
+              "time": "2026-04-10T13:14:28+08:00",
+              "module": "Step 2",
+              "action": "Build window index",
+              "result": "windows=1478, active_labels=75"
+            },
+            {
+              "time": "2026-04-10T13:23:45+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=200/1478"
+            },
+            {
+              "time": "2026-04-10T13:33:37+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=400/1478"
+            },
+            {
+              "time": "2026-04-10T13:42:25+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=600/1478"
+            },
+            {
+              "time": "2026-04-10T13:51:19+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=800/1478"
+            },
+            {
+              "time": "2026-04-10T14:01:30+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1000/1478"
+            },
+            {
+              "time": "2026-04-10T14:10:58+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1200/1478"
+            },
+            {
+              "time": "2026-04-10T14:20:38+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1400/1478"
+            },
+            {
+              "time": "2026-04-10T14:24:24+08:00",
+              "module": "Step 2",
+              "action": "Extract window features",
+              "result": "feature_rows=1478, short_audio=0, near_silent=0, failures=0"
+            },
+            {
+              "time": "2026-04-10T14:24:24+08:00",
+              "module": "Step 2",
+              "action": "Write artifacts",
+              "result": "tables=8, features=162, active_labels=75"
+            }
+          ],
+          "metrics": {
+            "window_count": 1478,
+            "active_label_count": 75,
+            "feature_column_count": 162,
+            "failure_count": 0,
+            "near_silent_count": 0,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "window_index.csv",
+              "ml_features.csv",
+              "label_matrix.csv",
+              "active_labels.csv",
+              "window_qc.csv",
+              "feature_failures.csv",
+              "feature_manifest.json",
+              "feature_qc.json"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T14:43:00+08:00",
+          "finished_at": "2026-04-10T14:46:55+08:00",
+          "environment_name": "smart_audio_hw",
+          "tasks": [
+            {
+              "id": "S2-01",
+              "task": "Build 5-second soundscape window index",
+              "status": "Completed",
+              "output": "window_index.csv and active_labels.csv inputs",
+              "started_at": "2026-04-10T14:43:01+08:00",
+              "finished_at": "2026-04-10T14:43:01+08:00"
+            },
+            {
+              "id": "S2-02",
+              "task": "Load and preprocess 5-second audio windows",
+              "status": "Completed",
+              "output": "Normalized mono windows at 32 kHz",
+              "started_at": "2026-04-10T14:43:01+08:00",
+              "finished_at": "2026-04-10T14:46:55+08:00"
+            },
+            {
+              "id": "S2-03",
+              "task": "Extract speech-oriented acoustic feature families",
+              "status": "Completed",
+              "output": "MFCC, pitch, RMS, timbre, onset-rate features",
+              "started_at": "2026-04-10T14:43:01+08:00",
+              "finished_at": "2026-04-10T14:46:55+08:00"
+            },
+            {
+              "id": "S2-04",
+              "task": "Export feature tables, label matrix, QC reports, and runtime environment",
+              "status": "Completed",
+              "output": "CSV and JSON outputs under artifacts/step2/tables",
+              "started_at": "2026-04-10T14:46:55+08:00",
+              "finished_at": "2026-04-10T14:46:55+08:00"
+            },
+            {
+              "id": "S2-05",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T14:43:00+08:00",
+              "finished_at": "2026-04-10T14:46:55+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T14:43:00+08:00",
+              "module": "Step 2",
+              "action": "Initialize pipeline",
+              "result": "Using environment smart_audio_hw"
+            },
+            {
+              "time": "2026-04-10T14:43:01+08:00",
+              "module": "Step 2",
+              "action": "Check runtime environment",
+              "result": "gpu_count=1, torch_cuda_available=False"
+            },
+            {
+              "time": "2026-04-10T14:43:01+08:00",
+              "module": "Step 2",
+              "action": "Build window index",
+              "result": "windows=1478, active_labels=75"
+            },
+            {
+              "time": "2026-04-10T14:43:35+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=200/1478"
+            },
+            {
+              "time": "2026-04-10T14:44:06+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=400/1478"
+            },
+            {
+              "time": "2026-04-10T14:44:38+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=600/1478"
+            },
+            {
+              "time": "2026-04-10T14:45:08+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=800/1478"
+            },
+            {
+              "time": "2026-04-10T14:45:40+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1000/1478"
+            },
+            {
+              "time": "2026-04-10T14:46:11+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1200/1478"
+            },
+            {
+              "time": "2026-04-10T14:46:42+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1400/1478"
+            },
+            {
+              "time": "2026-04-10T14:46:55+08:00",
+              "module": "Step 2",
+              "action": "Extract window features",
+              "result": "feature_rows=1478, short_audio=0, near_silent=0, failures=0"
+            },
+            {
+              "time": "2026-04-10T14:46:55+08:00",
+              "module": "Step 2",
+              "action": "Write artifacts",
+              "result": "tables=9, features=162, active_labels=75"
+            }
+          ],
+          "metrics": {
+            "window_count": 1478,
+            "active_label_count": 75,
+            "feature_column_count": 162,
+            "failure_count": 0,
+            "near_silent_count": 0,
+            "gpu_count": 1,
+            "torch_cuda_available": false,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "window_index.csv",
+              "ml_features.csv",
+              "label_matrix.csv",
+              "active_labels.csv",
+              "window_qc.csv",
+              "feature_failures.csv",
+              "feature_manifest.json",
+              "feature_qc.json",
+              "runtime_environment.json"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-06-05T11:54:26+08:00",
+          "finished_at": "2026-06-05T11:58:36+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S2-01",
+              "task": "Build 5-second soundscape window index",
+              "status": "Completed",
+              "output": "window_index.csv and active_labels.csv inputs",
+              "started_at": "2026-06-05T11:54:31+08:00",
+              "finished_at": "2026-06-05T11:54:31+08:00"
+            },
+            {
+              "id": "S2-02",
+              "task": "Load and preprocess 5-second audio windows",
+              "status": "Completed",
+              "output": "Normalized mono windows at 32 kHz",
+              "started_at": "2026-06-05T11:54:31+08:00",
+              "finished_at": "2026-06-05T11:58:36+08:00"
+            },
+            {
+              "id": "S2-03",
+              "task": "Extract speech-oriented acoustic feature families",
+              "status": "Completed",
+              "output": "MFCC, pitch, RMS, timbre, onset-rate features",
+              "started_at": "2026-06-05T11:54:31+08:00",
+              "finished_at": "2026-06-05T11:58:36+08:00"
+            },
+            {
+              "id": "S2-04",
+              "task": "Export feature tables, label matrix, QC reports, and runtime environment",
+              "status": "Completed",
+              "output": "CSV and JSON outputs under artifacts/step2/tables",
+              "started_at": "2026-06-05T11:58:36+08:00",
+              "finished_at": "2026-06-05T11:58:36+08:00"
+            },
+            {
+              "id": "S2-05",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-06-05T11:54:26+08:00",
+              "finished_at": "2026-06-05T11:58:36+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-06-05T11:54:26+08:00",
+              "module": "Step 2",
+              "action": "Initialize pipeline",
+              "result": "Using environment vision_lab"
+            },
+            {
+              "time": "2026-06-05T11:54:31+08:00",
+              "module": "Step 2",
+              "action": "Check runtime environment",
+              "result": "gpu_count=1, torch_cuda_available=True"
+            },
+            {
+              "time": "2026-06-05T11:54:31+08:00",
+              "module": "Step 2",
+              "action": "Build window index",
+              "result": "windows=1478, active_labels=75"
+            },
+            {
+              "time": "2026-06-05T11:55:04+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=200/1478"
+            },
+            {
+              "time": "2026-06-05T11:55:44+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=400/1478"
+            },
+            {
+              "time": "2026-06-05T11:56:19+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=600/1478"
+            },
+            {
+              "time": "2026-06-05T11:56:50+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=800/1478"
+            },
+            {
+              "time": "2026-06-05T11:57:26+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1000/1478"
+            },
+            {
+              "time": "2026-06-05T11:57:58+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1200/1478"
+            },
+            {
+              "time": "2026-06-05T11:58:25+08:00",
+              "module": "Step 2",
+              "action": "Feature extraction progress",
+              "result": "processed=1400/1478"
+            },
+            {
+              "time": "2026-06-05T11:58:36+08:00",
+              "module": "Step 2",
+              "action": "Extract window features",
+              "result": "feature_rows=1478, short_audio=0, near_silent=0, failures=0"
+            },
+            {
+              "time": "2026-06-05T11:58:36+08:00",
+              "module": "Step 2",
+              "action": "Write artifacts",
+              "result": "tables=9, features=161, active_labels=75"
+            }
+          ],
+          "metrics": {
+            "window_count": 1478,
+            "active_label_count": 75,
+            "feature_column_count": 161,
+            "failure_count": 0,
+            "near_silent_count": 0,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "window_index.csv",
+              "ml_features.csv",
+              "label_matrix.csv",
+              "active_labels.csv",
+              "window_qc.csv",
+              "feature_failures.csv",
+              "feature_manifest.json",
+              "feature_qc.json",
+              "runtime_environment.json"
+            ]
+          }
+        }
+      ]
+    },
+    "step3": {
+      "module_id": "step3",
+      "module_name": "Step 3 Classical ML",
+      "artifact_root": "artifacts/step3",
+      "notes": "Classical ML baselines on speech-style acoustic features",
+      "runs": [
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T15:02:20+08:00",
+          "finished_at": "2026-04-10T15:04:17+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S3-01",
+              "task": "Load and align Step 2 features with label matrix",
+              "status": "Completed",
+              "output": "Aligned X/Y matrices keyed by window_id",
+              "started_at": "2026-04-10T15:02:23+08:00",
+              "finished_at": "2026-04-10T15:02:23+08:00"
+            },
+            {
+              "id": "S3-02",
+              "task": "Train 5-fold classical ML baselines",
+              "status": "Completed",
+              "output": "Logistic regression, linear SVM, random forest, KNN",
+              "started_at": "2026-04-10T15:02:23+08:00",
+              "finished_at": "2026-04-10T15:04:17+08:00"
+            },
+            {
+              "id": "S3-03",
+              "task": "Export CV tables, OOF predictions, manifests, and plots",
+              "status": "Completed",
+              "output": "CSV/JSON summaries and report-ready figures under artifacts/step3",
+              "started_at": "2026-04-10T15:04:17+08:00",
+              "finished_at": "2026-04-10T15:04:17+08:00"
+            },
+            {
+              "id": "S3-04",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T15:02:20+08:00",
+              "finished_at": "2026-04-10T15:04:17+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T15:02:20+08:00",
+              "module": "Step 3",
+              "action": "Initialize pipeline",
+              "result": "Using environment vision_lab"
+            },
+            {
+              "time": "2026-04-10T15:02:23+08:00",
+              "module": "Step 3",
+              "action": "Check runtime environment",
+              "result": "gpu_count=1, torch_cuda_available=True"
+            },
+            {
+              "time": "2026-04-10T15:02:23+08:00",
+              "module": "Step 3",
+              "action": "Load dataset",
+              "result": "samples=739, feature_columns=162, label_columns=75, duplicates_removed=739"
+            },
+            {
+              "time": "2026-04-10T15:04:17+08:00",
+              "module": "Step 3",
+              "action": "Run cross-validation",
+              "result": "models=4, folds=5, oof_rows=739"
+            },
+            {
+              "time": "2026-04-10T15:04:17+08:00",
+              "module": "Step 3",
+              "action": "Write artifacts",
+              "result": "tables=6, figures=2"
+            }
+          ],
+          "metrics": {
+            "sample_count": 739,
+            "feature_column_count": 162,
+            "label_column_count": 75,
+            "model_count": 4,
+            "best_macro_roc_auc": 0.9728010625116268,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "cv_results.csv",
+              "fold_results.csv",
+              "per_label_results.csv",
+              "oof_predictions.csv",
+              "training_manifest.json",
+              "training_qc.json"
+            ],
+            "figures": [
+              "model_comparison.png",
+              "per_label_auc_top_bottom.png"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T15:05:10+08:00",
+          "finished_at": "2026-04-10T15:07:07+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S3-01",
+              "task": "Load and align Step 2 features with label matrix",
+              "status": "Completed",
+              "output": "Aligned X/Y matrices keyed by window_id",
+              "started_at": "2026-04-10T15:05:13+08:00",
+              "finished_at": "2026-04-10T15:05:13+08:00"
+            },
+            {
+              "id": "S3-02",
+              "task": "Train 5-fold classical ML baselines",
+              "status": "Completed",
+              "output": "Logistic regression, linear SVM, random forest, KNN",
+              "started_at": "2026-04-10T15:05:13+08:00",
+              "finished_at": "2026-04-10T15:07:07+08:00"
+            },
+            {
+              "id": "S3-03",
+              "task": "Export CV tables, OOF predictions, manifests, and plots",
+              "status": "Completed",
+              "output": "CSV/JSON summaries and report-ready figures under artifacts/step3",
+              "started_at": "2026-04-10T15:07:07+08:00",
+              "finished_at": "2026-04-10T15:07:07+08:00"
+            },
+            {
+              "id": "S3-04",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T15:05:10+08:00",
+              "finished_at": "2026-04-10T15:07:07+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T15:05:10+08:00",
+              "module": "Step 3",
+              "action": "Initialize pipeline",
+              "result": "Using environment vision_lab"
+            },
+            {
+              "time": "2026-04-10T15:05:13+08:00",
+              "module": "Step 3",
+              "action": "Check runtime environment",
+              "result": "gpu_count=1, torch_cuda_available=True"
+            },
+            {
+              "time": "2026-04-10T15:05:13+08:00",
+              "module": "Step 3",
+              "action": "Load dataset",
+              "result": "samples=739, feature_columns=162, label_columns=75, duplicates_removed=739"
+            },
+            {
+              "time": "2026-04-10T15:07:07+08:00",
+              "module": "Step 3",
+              "action": "Run cross-validation",
+              "result": "models=4, folds=5, oof_rows=739"
+            },
+            {
+              "time": "2026-04-10T15:07:07+08:00",
+              "module": "Step 3",
+              "action": "Write artifacts",
+              "result": "tables=6, figures=2"
+            }
+          ],
+          "metrics": {
+            "sample_count": 739,
+            "feature_column_count": 162,
+            "label_column_count": 75,
+            "model_count": 4,
+            "best_macro_roc_auc": 0.9728010625116268,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "cv_results.csv",
+              "fold_results.csv",
+              "per_label_results.csv",
+              "oof_predictions.csv",
+              "training_manifest.json",
+              "training_qc.json"
+            ],
+            "figures": [
+              "model_comparison.png",
+              "per_label_auc_top_bottom.png"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-06-05T11:58:51+08:00",
+          "finished_at": "2026-06-05T12:02:11+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S3-01",
+              "task": "Load and align Step 2 features with label matrix",
+              "status": "Completed",
+              "output": "Aligned X/Y matrices keyed by window_id",
+              "started_at": "2026-06-05T11:58:54+08:00",
+              "finished_at": "2026-06-05T11:58:54+08:00"
+            },
+            {
+              "id": "S3-02",
+              "task": "Train 5-fold classical ML baselines",
+              "status": "Completed",
+              "output": "Logistic regression, linear SVM, random forest, KNN",
+              "started_at": "2026-06-05T11:58:54+08:00",
+              "finished_at": "2026-06-05T12:02:10+08:00"
+            },
+            {
+              "id": "S3-03",
+              "task": "Export CV tables, OOF predictions, manifests, and plots",
+              "status": "Completed",
+              "output": "CSV/JSON summaries and report-ready figures under artifacts/step3",
+              "started_at": "2026-06-05T12:02:10+08:00",
+              "finished_at": "2026-06-05T12:02:11+08:00"
+            },
+            {
+              "id": "S3-04",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-06-05T11:58:51+08:00",
+              "finished_at": "2026-06-05T12:02:11+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-06-05T11:58:51+08:00",
+              "module": "Step 3",
+              "action": "Initialize pipeline",
+              "result": "Using environment vision_lab"
+            },
+            {
+              "time": "2026-06-05T11:58:54+08:00",
+              "module": "Step 3",
+              "action": "Check runtime environment",
+              "result": "gpu_count=1, torch_cuda_available=True"
+            },
+            {
+              "time": "2026-06-05T11:58:54+08:00",
+              "module": "Step 3",
+              "action": "Load dataset",
+              "result": "samples=739, feature_columns=161, label_columns=75, duplicates_removed=739"
+            },
+            {
+              "time": "2026-06-05T12:02:10+08:00",
+              "module": "Step 3",
+              "action": "Run cross-validation",
+              "result": "models=4, folds=5, oof_rows=739"
+            },
+            {
+              "time": "2026-06-05T12:02:11+08:00",
+              "module": "Step 3",
+              "action": "Write artifacts",
+              "result": "tables=6, figures=2"
+            }
+          ],
+          "metrics": {
+            "sample_count": 739,
+            "feature_column_count": 161,
+            "label_column_count": 75,
+            "model_count": 4,
+            "best_macro_roc_auc": 0.9722271503038475,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "cv_results.csv",
+              "fold_results.csv",
+              "per_label_results.csv",
+              "oof_predictions.csv",
+              "training_manifest.json",
+              "training_qc.json"
+            ],
+            "figures": [
+              "model_comparison.png",
+              "per_label_auc_top_bottom.png"
+            ]
+          }
+        }
+      ]
+    },
+    "step4": {
+      "module_id": "step4",
+      "module_name": "Step 4 CNN Baseline",
+      "artifact_root": "artifacts/step4",
+      "notes": "Lightweight CNN on log-Mel spectrograms with GPU training and Step 3 comparison",
+      "runs": [
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T15:30:54+08:00",
+          "finished_at": "2026-04-10T15:39:49+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S4-01",
+              "task": "Precompute log-Mel cache with the audio feature environment",
+              "status": "Completed",
+              "output": "Mel spectrogram cache and spectrogram metadata",
+              "started_at": "2026-04-10T15:30:55+08:00",
+              "finished_at": "2026-04-10T15:31:11+08:00"
+            },
+            {
+              "id": "S4-02",
+              "task": "Load deduplicated Step 2 windows and cached log-Mel tensors",
+              "status": "Completed",
+              "output": "Step 4 dataset aligned by unique window_id",
+              "started_at": "2026-04-10T15:31:11+08:00",
+              "finished_at": "2026-04-10T15:31:11+08:00"
+            },
+            {
+              "id": "S4-03",
+              "task": "Train 5-fold CNN baseline on log-Mel spectrograms",
+              "status": "Completed",
+              "output": "OOF probabilities and fold checkpoints",
+              "started_at": "2026-04-10T15:31:11+08:00",
+              "finished_at": "2026-04-10T15:39:48+08:00"
+            },
+            {
+              "id": "S4-04",
+              "task": "Export CNN metrics, comparison plots, and manifests",
+              "status": "Completed",
+              "output": "Step 4 tables, figures, and model checkpoints under artifacts/step4",
+              "started_at": "2026-04-10T15:39:48+08:00",
+              "finished_at": "2026-04-10T15:39:49+08:00"
+            },
+            {
+              "id": "S4-05",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T15:30:54+08:00",
+              "finished_at": "2026-04-10T15:39:49+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T15:30:54+08:00",
+              "module": "Step 4",
+              "action": "Initialize pipeline",
+              "result": "Using environment vision_lab"
+            },
+            {
+              "time": "2026-04-10T15:30:55+08:00",
+              "module": "Step 4",
+              "action": "Check runtime environment",
+              "result": "gpu_count=1, torch_cuda_available=True"
+            },
+            {
+              "time": "2026-04-10T15:31:11+08:00",
+              "module": "Step 4",
+              "action": "Run precompute stage",
+              "result": "Mel cache: D:\\desktop\\��������ҵ\\�ǻ�����\\����ҵ\\artifacts\\step4\\cache\\mel_spectrograms.npy"
+            },
+            {
+              "time": "2026-04-10T15:31:11+08:00",
+              "module": "Step 4",
+              "action": "Load dataset",
+              "result": "samples=739, label_columns=75, spectrogram_shape=[128, 313]"
+            },
+            {
+              "time": "2026-04-10T15:39:48+08:00",
+              "module": "Step 4",
+              "action": "Run cross-validation",
+              "result": "folds=5, device=cuda, oof_rows=739"
+            },
+            {
+              "time": "2026-04-10T15:39:49+08:00",
+              "module": "Step 4",
+              "action": "Write artifacts",
+              "result": "tables=10, figures=3, saved_models=5"
+            }
+          ],
+          "metrics": {
+            "sample_count": 739,
+            "label_column_count": 75,
+            "cnn_macro_roc_auc": 0.9027407486724904,
+            "cnn_macro_f1": 0.23733957134248587,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "cv_results.csv",
+              "fold_results.csv",
+              "per_label_results.csv",
+              "oof_predictions.csv",
+              "epoch_history.csv",
+              "spectrogram_metadata.csv",
+              "precompute_qc.json",
+              "runtime_environment.json",
+              "training_manifest.json",
+              "training_qc.json"
+            ],
+            "figures": [
+              "model_vs_classical.png",
+              "dl_training_curves.png",
+              "per_label_auc_top_bottom.png"
+            ],
+            "files": [
+              "models\\best_model_fold1.pt",
+              "models\\best_model_fold2.pt",
+              "models\\best_model_fold3.pt",
+              "models\\best_model_fold4.pt",
+              "models\\best_model_fold5.pt",
+              "models\\label_columns.json",
+              "models\\model_config.json",
+              "cache\\mel_spectrograms.npy",
+              "cache\\label_matrix.npy"
+            ]
+          }
+        }
+      ]
+    },
+    "step5": {
+      "module_id": "step5",
+      "module_name": "Step 5 UI",
+      "artifact_root": "artifacts/step5",
+      "notes": "Gradio UI for CNN inference plus speech-recognition feature visualization",
+      "runs": [
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T15:55:42+08:00",
+          "finished_at": "2026-04-10T15:55:42+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S5-01",
+              "task": "Load Step 4 CNN checkpoint and label metadata for UI inference",
+              "status": "Completed",
+              "output": "Fold-1 checkpoint and label lookup ready for inference",
+              "started_at": "2026-04-10T15:55:42+08:00",
+              "finished_at": "2026-04-10T15:55:42+08:00"
+            },
+            {
+              "id": "S5-02",
+              "task": "Build Gradio interface with audio upload and visualizations",
+              "status": "Completed",
+              "output": "Single-page UI with waveform, log-Mel, and Top-3 outputs",
+              "started_at": "2026-04-10T15:55:42+08:00",
+              "finished_at": "2026-04-10T15:55:42+08:00"
+            },
+            {
+              "id": "S5-03",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T15:55:42+08:00",
+              "finished_at": "2026-04-10T15:55:42+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T15:55:42+08:00",
+              "module": "Step 5",
+              "action": "Register UI runtime",
+              "result": "environment=vision_lab, model=best_model_fold1.pt"
+            },
+            {
+              "time": "2026-04-10T15:55:42+08:00",
+              "module": "Step 5",
+              "action": "Prepare UI artifacts",
+              "result": "runtime_environment.json and ui_manifest.json written"
+            }
+          ],
+          "metrics": {
+            "ui_framework": "gradio",
+            "prediction_model": "cnn_logmel",
+            "sample_rate": 32000,
+            "window_seconds": 5.0,
+            "label_count": 75,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "runtime_environment.json",
+              "ui_manifest.json"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-04-10T15:56:11+08:00",
+          "finished_at": "2026-04-10T15:56:11+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S5-01",
+              "task": "Load Step 4 CNN checkpoint and label metadata for UI inference",
+              "status": "Completed",
+              "output": "Fold-1 checkpoint and label lookup ready for inference",
+              "started_at": "2026-04-10T15:56:11+08:00",
+              "finished_at": "2026-04-10T15:56:11+08:00"
+            },
+            {
+              "id": "S5-02",
+              "task": "Build Gradio interface with audio upload and visualizations",
+              "status": "Completed",
+              "output": "Single-page UI with waveform, log-Mel, and Top-3 outputs",
+              "started_at": "2026-04-10T15:56:11+08:00",
+              "finished_at": "2026-04-10T15:56:11+08:00"
+            },
+            {
+              "id": "S5-03",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-04-10T15:56:11+08:00",
+              "finished_at": "2026-04-10T15:56:11+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-04-10T15:56:11+08:00",
+              "module": "Step 5",
+              "action": "Register UI runtime",
+              "result": "environment=vision_lab, model=best_model_fold1.pt"
+            },
+            {
+              "time": "2026-04-10T15:56:11+08:00",
+              "module": "Step 5",
+              "action": "Prepare UI artifacts",
+              "result": "runtime_environment.json and ui_manifest.json written"
+            }
+          ],
+          "metrics": {
+            "ui_framework": "gradio",
+            "prediction_model": "cnn_logmel",
+            "sample_rate": 32000,
+            "window_seconds": 5.0,
+            "label_count": 75,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "runtime_environment.json",
+              "ui_manifest.json"
+            ]
+          }
+        },
+        {
+          "run_status": "completed",
+          "started_at": "2026-05-29T11:09:45+08:00",
+          "finished_at": "2026-05-29T11:09:45+08:00",
+          "environment_name": "vision_lab",
+          "tasks": [
+            {
+              "id": "S5-01",
+              "task": "Load Step 4 CNN checkpoint and label metadata for UI inference",
+              "status": "Completed",
+              "output": "Fold-1 checkpoint and label lookup ready for inference",
+              "started_at": "2026-05-29T11:09:45+08:00",
+              "finished_at": "2026-05-29T11:09:45+08:00"
+            },
+            {
+              "id": "S5-02",
+              "task": "Build Gradio interface with audio upload and visualizations",
+              "status": "Completed",
+              "output": "Prediction, speech-feature inspection, and signal-processing pipeline tabs",
+              "started_at": "2026-05-29T11:09:45+08:00",
+              "finished_at": "2026-05-29T11:09:45+08:00"
+            },
+            {
+              "id": "S5-03",
+              "task": "Refresh dynamic progress board",
+              "status": "Completed",
+              "output": "progress.md and shared project progress state",
+              "started_at": "2026-05-29T11:09:45+08:00",
+              "finished_at": "2026-05-29T11:09:45+08:00"
+            }
+          ],
+          "logs": [
+            {
+              "time": "2026-05-29T11:09:45+08:00",
+              "module": "Step 5",
+              "action": "Register UI runtime",
+              "result": "environment=vision_lab, model=best_model_fold1.pt"
+            },
+            {
+              "time": "2026-05-29T11:09:45+08:00",
+              "module": "Step 5",
+              "action": "Prepare UI artifacts",
+              "result": "runtime_environment.json and ui_manifest.json written"
+            }
+          ],
+          "metrics": {
+            "ui_framework": "gradio",
+            "prediction_model": "cnn_logmel",
+            "sample_rate": 32000,
+            "window_seconds": 5.0,
+            "label_count": 75,
+            "gpu_count": 1,
+            "torch_cuda_available": true,
+            "progress_board": "progress.md"
+          },
+          "artifact_manifest": {
+            "tables": [
+              "runtime_environment.json",
+              "ui_manifest.json"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
